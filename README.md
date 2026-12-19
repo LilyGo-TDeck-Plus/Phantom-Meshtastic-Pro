@@ -1,5 +1,7 @@
 # Phantom Meshtastic Pro — Wio Tracker L2 Pro
 
+![Phantom Meshtastic Pro cover](phantom-meshtastic-pro-cover-v4.png)
+
 Version 1. Meshtastic MUI base (2.8.4 dev, GPL-3.0) plus Phantom modules:
 Weather, Wi-Fi Human, Thermal (TMOS), PIR, TV Remote (IR transmit-only),
 ENV III, Spectrums, REM-POD, Radar/3D, RFID (contents only), themes,
